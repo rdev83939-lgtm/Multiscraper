@@ -1,8 +1,8 @@
 {
-    "rewrites": [
-        {
-            "source": "/(.*)",
-            "destination": "/src/index.js"
-        }
-    ]
+  "rewrites": [
+    {
+      "source": "/((?!configure\\.html|assets/).*)",
+      "destination": "/api/index.js"
+    }
+  ]
 }
