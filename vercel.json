@@ -2,7 +2,7 @@
     "rewrites": [
         {
             "source": "/(.*)",
-            "destination": "Addon.js"
+            "destination": "/src/index.js"
         }
     ]
 }
